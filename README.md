@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="docs/assets/solemates-logo.jpeg" width="120" alt="SoleMates Logo" />
+
   <h1>SoleMates — Django Footwear Storefront</h1>
 
   **A full-stack e-commerce footwear platform built with Django and Microsoft SQL Server, featuring catalog browsing, cart & checkout, inventory management, and audit trails.**
@@ -20,6 +22,10 @@
 ## Storefront & Admin Features
 
 **SoleMates-Django** extends the static SoleMates storefront into a database-backed Django web application with custom user authentication, product variant management, shopping cart & billing workflows, and an admin dashboard.
+
+<div align="center">
+  <img src="docs/assets/solemates-preview.png" alt="SoleMates Storefront Preview" width="800" />
+</div>
 
 - **Catalog & Discovery:** Product listings (`Product`, `ProductDetails`), `NewArrival`, `BestSeller`, `RelatedProducts`, and `SearchProduct` views.
 - **Cart & Orders:** Persistent `Cart` / `CartItem` management, `Customer` & `BillingDetails` capture, and `Order` / `OrderItem` processing.
